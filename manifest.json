@@ -1,0 +1,37 @@
+{
+  "id": "./",
+  "name": "WishCraft \u2014 Greeting Cards & Sealed Letters",
+  "short_name": "WishCraft",
+  "description": "Create interactive animated greeting cards and sealed letters with live Gemini AI styles, music, photos, optional passcodes, and shareable QR links.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#120918",
+  "theme_color": "#120918",
+  "categories": [
+    "lifestyle",
+    "personalization",
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

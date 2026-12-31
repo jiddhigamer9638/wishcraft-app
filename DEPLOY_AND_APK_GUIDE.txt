@@ -1,0 +1,36 @@
+WISHCRAFT FULL-FLEDGED NETLIFY + LIVE GEMINI AI + APK DEPLOY GUIDE
+==================================================================
+
+WHAT'S IN THIS PACKAGE:
+- index.html                  : Full WishCraft app (Greeting Cards + Sealed Letters + Live Gemini 2.5 Flash)
+- netlify/functions/gemini.js : Secure Netlify serverless proxy so all your users get Live Gemini AI
+- netlify.toml                : Netlify config (functions + Android TWA assetlinks.json header)
+- manifest.json & sw.js       : Full Android PWA manifest + offline service worker
+- icon-192.png & icon-512.png : High-res Android & Play Store app icons
+- privacy.html                : Ready-to-use Privacy Policy URL for Google Play Console
+
+HOW TO DEPLOY WITH LIVE GEMINI AI ON NETLIFY:
+
+OPTION A — FULL PUBLIC APP (Recommended for Play Store — Hides Your API Key)
+1. Get a free Gemini API key at https://aistudio.google.com/apikey
+2. Push this unzipped folder to a GitHub repo (or deploy via Netlify CLI: `npx netlify deploy --prod`).
+   (Note: Netlify's drag-and-drop does not activate serverless functions; GitHub deploy or Netlify CLI does!)
+3. In Netlify Dashboard -> your site -> Site configuration -> Environment variables:
+   Add key:   GEMINI_API_KEY
+   Add value: (your Google AI Studio key)
+4. Trigger a redeploy. WishCraft will automatically show:
+   "Live Gemini 2.5 Flash Connected (Netlify Server)"!
+
+OPTION B — QUICK DRAG-AND-DROP ON NETLIFY DROP
+1. Drag and drop this unzipped folder onto https://app.netlify.com/drop
+2. Open your live site -> tap "Gemini AI" -> tap "Connect Live Gemini API" ->
+   paste your Google AI Studio key (saved privately on your device).
+   Even without a key, the Built-in Smart Engine works offline!
+
+HOW TO GET YOUR .APK & PLAY STORE .AAB (2 MINUTES):
+1. Copy your live Netlify HTTPS URL.
+2. Go to https://www.pwabuilder.com/ and paste your URL.
+3. Click "Package for Stores" -> "Android" -> "Generate Package".
+4. Download the zip: you'll get an installable .apk (for your phone) AND a signed .aab (for Google Play).
+5. For Play Store / full-screen mode without a Chrome bar, place PWABuilder's `assetlinks.json`
+   inside `.well-known/assetlinks.json` in your Netlify site and redeploy.
