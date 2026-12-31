@@ -3155,13 +3155,6 @@ function render(){
 }
 render();
 <\/script>
-<script>
-  if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
-    window.addEventListener('load', function () {
-      navigator.serviceWorker.register('./sw.js').catch(function () {});
-    });
-  }
-</script>
 </body>
 </html>`;
 
@@ -4597,5 +4590,12 @@ No matter how busy days get, please know that you are appreciated, cherished, an
       if (window.lucide) lucide.createIcons();
     });
   </script>
+<script>
+  if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('./sw.js').catch(function () {});
+    });
+  }
+</script>
 </body>
 </html>
